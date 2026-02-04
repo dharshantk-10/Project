@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Recommendation System</title>
+    <meta name="description" content="Get personalized car recommendations based on your preferences">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🚗</div>
+            <h1>Car Recommendation System</h1>
+            <p class="subtitle">Find your perfect car based on your preferences</p>
+        </header>
+
+        <main>
+            <form id="preferences-form" class="preferences-card">
+                <h2>Your Preferences</h2>
+
+                <div class="form-group">
+                    <label for="budget">💰 Budget (in ₹ Lakhs)</label>
+                    <select id="budget" required>
+                        <option value="">Select your budget</option>
+                        <option value="low">Under ₹8 Lakhs</option>
+                        <option value="medium">₹8 - ₹15 Lakhs</option>
+                        <option value="high">₹15 - ₹30 Lakhs</option>
+                        <option value="premium">Above ₹30 Lakhs</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="fuel">⛽ Preferred Fuel Type</label>
+                    <select id="fuel" required>
+                        <option value="">Select fuel type</option>
+                        <option value="petrol">Petrol</option>
+                        <option value="diesel">Diesel</option>
+                        <option value="electric">Electric</option>
+                        <option value="hybrid">Hybrid</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mileage">📊 Mileage Priority</label>
+                    <select id="mileage" required>
+                        <option value="">Select mileage priority</option>
+                        <option value="high">High Mileage (20+ km/l)</option>
+                        <option value="medium">Moderate Mileage (12-20 km/l)</option>
+                        <option value="low">Performance Over Mileage</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="usage">🎯 Primary Usage</label>
+                    <select id="usage" required>
+                        <option value="">Select usage type</option>
+                        <option value="city">City Commute</option>
+                        <option value="highway">Highway Travel</option>
+                        <option value="offroad">Off-Road Adventures</option>
+                        <option value="mixed">Mixed Usage</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="family">👨‍👩‍👧‍👦 Family Size</label>
+                    <select id="family" required>
+                        <option value="">Select family size</option>
+                        <option value="single">1-2 Members</option>
+                        <option value="small">3-4 Members</option>
+                        <option value="large">5-7 Members</option>
+                        <option value="joint">7+ Members</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>Get Recommendations</span>
+                    <span class="btn-icon">→</span>
+                </button>
+            </form>
+
+            <div id="results" class="results-section hidden">
+                <h2>🎉 Your Perfect Car Matches</h2>
+                <p class="results-subtitle">Based on your preferences, here are the top recommendations</p>
+                <div id="car-list" class="car-grid"></div>
+                <button id="reset-btn" class="reset-btn">← Start Over</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built for College Project Demo | Simple Rule-Based Recommendation System</p>
+        </footer>
+    </div>
+
+    <script src="cars_data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
